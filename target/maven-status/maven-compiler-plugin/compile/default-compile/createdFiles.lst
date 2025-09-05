@@ -1,0 +1,8 @@
+rohansingh\AbstractComponents\AbstractComponent.class
+rohansingh\pageobjects\CartPage.class
+rohansingh\resources\ExtentReporterNG.class
+rohansingh\pageobjects\ConfirmationPage.class
+rohansingh\pageobjects\CheckoutPage.class
+rohansingh\pageobjects\LandingPage.class
+rohansingh\pageobjects\ProductCatalogue.class
+rohansingh\pageobjects\OrderPage.class
